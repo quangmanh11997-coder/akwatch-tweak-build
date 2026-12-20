@@ -42,11 +42,11 @@ Build:
 ```bash
 # Jailbreak rootless (Dopamine, palera1n rootless...)
 make clean
-make package THEOS_PACKAGE_SCHEME=rootless FINAL_PACKAGE
+make package THEOS_PACKAGE_SCHEME=rootless FINALPACKAGE=1
 
 # Hoặc jailbreak rootful cũ (unc0ver/checkra1n rootful...)
 make clean
-make package FINAL_PACKAGE
+make package FINALPACKAGE=1
 ```
 
 File `.deb` nằm trong `packages/`. Cài qua Sileo/Filza hoặc scp lên máy rồi `dpkg -i AKWatch_*.deb`.
