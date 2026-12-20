@@ -1,0 +1,30 @@
+name: Build AKWatch rootless deb
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Theos
+        uses: Randomblock1/theos-action@main
+        with:
+          theos-dir: ${{ github.workspace }}/theos
+
+      - name: Build rootless package
+        run: |
+          make clean
+          make package THEOS_PACKAGE_SCHEME=rootless FINAL_PACKAGE
+
+      - name: Upload deb artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AKWatch-rootless-deb
+          path: packages/*.deb
+          if-no-files-found: error
