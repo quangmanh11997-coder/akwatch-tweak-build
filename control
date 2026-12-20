@@ -1,0 +1,9 @@
+Package: com.kai.akwatch
+Name: AKWatch
+Version: 0.1.0
+Architecture: iphoneos arm64 arm64e
+Maintainer: Kai
+Author: Kai
+Section: Tweaks
+Description: Watch text input and account identifiers in selected apps.
+Depends: mobilesubstrate
