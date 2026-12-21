@@ -1,6 +1,6 @@
 Package: com.kai.akwatch
 Name: AKWatch
-Version: 0.1.0
+Version: 0.2.0
 Architecture: iphoneos arm64 arm64e
 Maintainer: Kai
 Author: Kai
